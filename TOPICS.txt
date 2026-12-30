@@ -1,0 +1,16 @@
+stardew-valley-mod-manager
+stardew-valley
+valley-mod
+mod-manager
+stardew-valley-mod
+valley-mod-manager
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+export-list
+stardew-valley-windows
+stardew-valley-tool
+stardew-valley-save-editor
+stardew-valley-config-editor

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smartsealhack.github.io/stardew-valley-mod-manager/sitemap.xml
